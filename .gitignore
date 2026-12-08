@@ -1,4 +1,3 @@
-=======
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -217,4 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
->>>>>>> d0983c20150a6ad6f698ea131fd1d924a7fae5b3
+
+# Banco local
+*.db
